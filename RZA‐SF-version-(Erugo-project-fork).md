@@ -4,6 +4,8 @@
 
 Much has happened since the creation of this fork originally based on _Erugo 0.2.15_; Namely, Erugo's creator Dean Ward has returned and invited folks who've been working on improving Erugo to join him as maintainers of the project.  An exciting development, both that the project continues on as its original repo is revived, and exciting as someone who began working on improving Erugo with important features and security fixes.  I've worked to develop one of two forks, which gained some traction with the Erugo community.  Over the past couple of weeks we've been collaborating, and Dean has pulled things into Erugo upstream.  Dean has placed a focused effort toward making a unified release which incorporates our improvements along with Dean's pending features, functionality and release process improvements.  Dean has done a wonderful job, recently releasing several important versions and taking us up to version 0.4.0 as of the writing.
 
+## Upgrading
+
 ### What does it mean for those running a version of RZA-SF/Erugo container?
 
 The good news: Your upgrade to Erugo 0.3.x, and likely Erugo 0.4.0, should be handled seamlessly.  That said, we (Erugo maintainers) **highly recommend** backing up any data, application configuration and database for your deployment prior to performing your upgrade.  _If you're deploying Erugo as a container, your upgrade experience is simply pulling the Erugo container from ErugoOSS (version 0.3.0 in this example):_
