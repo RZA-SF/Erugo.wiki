@@ -8,13 +8,13 @@ Much has happened since the creation of this fork originally based on _Erugo 0.2
 
 ### What does it mean for those running a version of RZA-SF/Erugo container?
 
-The good news: Your upgrade to Erugo 0.3.x, and likely Erugo 0.4.0, should be handled seamlessly.  That said, we (Erugo maintainers) **highly recommend** backing up any data, application configuration and database for your deployment prior to performing your upgrade.  _If you're deploying Erugo as a container, your upgrade experience is simply pulling the Erugo container from ErugoOSS (version 0.3.0 in this example):_
+The good news: Your upgrade to Erugo 0.3.x, and likely Erugo 0.4.0, should be handled seamlessly.  That said, we (Erugo maintainers) **highly recommend** backing up any data, application configuration and database for your deployment prior to performing your upgrade.  _If you're deploying Erugo as a container, your upgrade experience is simply pulling the Erugo container from ErugoOSS (version 0.3.3 in this example):_
 
-> `docker pull ghcr.io/erugooss/erugo:0.3.0`
+> `docker pull ghcr.io/erugooss/erugo:0.3.3`
 
  _or_
 
-> `podman pull ghcr.io/erugooss/erugo:0.3.0`
+> `podman pull ghcr.io/erugooss/erugo:0.3.3`
 
 _and, running the container with your existing paths, environment variables and container volumes as applicable._
 
@@ -26,4 +26,5 @@ _and, running the container with your existing paths, environment variables and 
 | --- | --- | --- |
 | `erugo-0.2.16-6c61323` | erugo-0.3.2 | Successful, no issues observed<br>_pulled_ `ghcr.io/erugooss/erugo:0.3.2` |
 | `erugo-0.2.16-6c61323` with `ErugoOSS/erugo-0.3.2` upgrade applied | erugo-0.4.0 | Successful, no issues observed<br>_pulled_ `ghcr.io/erugooss/erugo:0.4.0` |
+| `erugo-0.2.16-6c61323` to `erugo-0.3.2`,`erugo-0.4.0` upgrades applied | erugo-0.4.1 | Successful, no issues observed<br>_pulled_ `ghcr.io/erugooss/erugo:0.4.1` |
 | In progress | In progress | In progress |
