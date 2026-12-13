@@ -5,9 +5,7 @@ a self-hosted file sharing application.
 
 ## About this fork
 
-This fork originated from Erugo 0.2.15 and contributed security fixes and feature 
-enhancements that have since been merged upstream. As of Erugo 0.4.1, this fork 
-tracks upstream closely. However with Eurgo 0.5.0, which was released December 13, 2026, there are no planned updates originating from this fork. Please plan to upgrade your RZA-SF containers to ErugoOSS if you haven't already. See more below.
+This fork originated from Erugo 0.2.15 and this fork has contributed security fixes and feature enhancements that have since been merged upstream. As of Erugo 0.4.1, this fork tracks upstream closely. However with Eurgo 0.5.0, which was released December 13, 2026, there are no planned updates originating from this fork. Please plan to upgrade your RZA-SF containers to ErugoOSS if you haven't already. See more below.
 
 Some extra good news: Features I'm working on will be contributed to ErugoOSS going forward. :-)
 
