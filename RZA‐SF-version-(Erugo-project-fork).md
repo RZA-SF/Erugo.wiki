@@ -8,7 +8,7 @@ Much has happened since the creation of this fork originally based on _Erugo 0.2
 
 ### What does it mean for those running a version of RZA-SF/Erugo container?
 
-The good news: Your upgrade to Erugo 0.3.x, and likely Erugo 0.4.0, should be handled seamlessly.  That said, we (Erugo maintainers) **highly recommend** backing up any data, application configuration and database for your deployment prior to performing your upgrade.  _If you're deploying Erugo as a container, your upgrade experience is simply pulling the Erugo container from ErugoOSS (version 0.3.3 in this example):_
+The good news: Your upgrade to Erugo 0.3.3, or Erugo 0.4.1, should be handled seamlessly.  That said, we (Erugo maintainers) **highly recommend** backing up any data, application configuration and database for your deployment prior to performing your upgrade.  _If you're deploying Erugo as a container, your upgrade experience is simply pulling the Erugo container from ErugoOSS (version 0.3.3 in this example):_
 
 > `docker pull ghcr.io/erugooss/erugo:0.3.3`
 
