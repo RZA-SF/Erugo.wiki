@@ -24,6 +24,7 @@ _and, running the container with your existing paths, environment variables and 
 
 | RZA-SF container version (upgrade from) | ErugoOSS container version (upgrade to) | Notes |
 | --- | --- | --- |
+| `erugo-0.2.16-6c61323` | erugo-0.5.0 | Successful, no issues observed<br>_pulled_ `ghcr.io/erugooss/erugo:0.5.0` |
 | `erugo-0.2.16-6c61323` | erugo-0.3.2 | Successful, no issues observed<br>_pulled_ `ghcr.io/erugooss/erugo:0.3.2` |
 | `erugo-0.2.16-6c61323` with `ErugoOSS/erugo-0.3.2` upgrade applied | erugo-0.4.0 | Successful, no issues observed<br>_pulled_ `ghcr.io/erugooss/erugo:0.4.0` |
 | `erugo-0.2.16-6c61323` to `erugo-0.3.2`,`erugo-0.4.0` upgrades applied | erugo-0.4.1 | Successful, no issues observed<br>_pulled_ `ghcr.io/erugooss/erugo:0.4.1` |
